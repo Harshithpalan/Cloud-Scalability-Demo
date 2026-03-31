@@ -1,0 +1,31 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# production
+/build
+
+# misc
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# src/
+# If you want to ignore specific source files, add them here
+
+# docs
+# We want to keep docs/assets in this repo as it contains the mockup
+# /docs
+
+# typescript
+tsconfig.tsbuildinfo
